@@ -5,6 +5,10 @@ Fork of [BrainDeLook/health-bridge-dashboard-card](https://github.com/BrainDeLoo
 
 Shows steps, active calories, distance, exercise minutes, sleep, resting heart rate, HRV, oxygen saturation, weight, body fat, lean mass, VO2 max and the last workout. Missing metrics are omitted. Includes English, German and Russian card labels, native theme colors, profile import, entity pickers and responsive charts.
 
+![Illustrative Life Dashboard Card preview using example values](images/preview.svg)
+
+*Illustrative preview adapted from the original card; actual metrics and charts depend on configuration and available data.*
+
 ## Installation
 
 Requires Home Assistant 2026.3 or newer, at least one supported integration with synced sensor data, and Recorder for charts. The Life Dashboard source targets the webhook integration, not the separate Postgres/Grafana stack or MQTT discovery.
